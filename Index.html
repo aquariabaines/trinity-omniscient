@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trinity Omniscient | Provider Portal</title>
+<style>
+:root {
+  --green: #173b35;
+  --gold: #c9aa69;
+  --cream: #f4f6f2;
+  --white: #ffffff;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--cream);
+  color: #26352f;
+}
+header {
+  background: var(--green);
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+  border-bottom: 4px solid var(--gold);
+}
+header h1 {
+  margin: 0;
+  letter-spacing: 2px;
+  font-size: 27px;
+}
+header p { color: #d9e5dc; }
+nav {
+  background: white;
+  padding: 14px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 6px #0001;
+}
+button {
+  background: var(--green);
+  color: white;
+  border: 0;
+  padding: 12px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:hover { opacity: .85; }
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 18px;
+}
+.panel {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 12px #0000000b;
+}
+h2 { color: var(--green); }
+.welcome {
+  background: var(--green);
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+}
+.welcome h2 { color: var(--gold); }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+.stat {
+  background: #eef4f0;
+  padding: 20px;
+  border-radius: 9px;
+  border-left: 4px solid var(--gold);
+}
+.stat strong {
+  display: block;
+  font-size: 25px;
+  color: var(--green);
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #68766d;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>TRINITY OMNISCIENT</h1>
+  <p>PROVIDER DOCUMENTATION PORTAL</p>
+  <p>Professional Documentation • Client Services • Provider Excellence</p>
+</header>
+
+<nav>
+  <button onclick="showPage('dashboard')">Dashboard</button>
+  <button onclick="showPage('documentation')">Service Documentation</button>
+  <button onclick="showPage('clients')">Client Management</button>
+  <button onclick="showPage('reports')">Reports</button>
+</nav>
+
+<main>
+
+<section id="dashboard">
+  <div class="welcome">
+    <h2>Welcome to Trinity Omniscient</h2>
+    <p>Your professional provider documentation workspace.</p>
+    <p>Supporting quality services, accurate documentation,
+    accountability, and excellence.</p>
+    <button onclick="showPage('documentation')">
+      Begin Service Documentation
+    </button>
+  </div>
+
+  <div class="cards">
+    <div class="stat">
+      <strong>0</strong>
+      <span>Service Notes</span>
+    </div>
+    <div class="stat">
+      <strong>0</strong>
+      <span>Active Clients</span>
+    </div>
+    <div class="stat">
+      <strong>0</strong>
+      <span>Pending Reviews</span>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>Provider Workspace</h2>
+    <p>Select a section above to begin working.</p>
+    <p>Trinity is designed to support organized,
+    consistent, and professional service documentation.</p>
+  </div>
+</section>
+
+<section id="documentation" hidden>
+  <div class="panel">
+    <h2>Service Documentation</h2>
+    <p>The service note generator will be developed in the next stage.</p>
+    <button onclick="showPage('dashboard')">Return to Dashboard</button>
+  </div>
+</section>
+
+<section id="clients" hidden>
+  <div class="panel">
+    <h2>Client Management</h2>
+    <p>Client profile management will be added in the next stage.</p>
+    <button onclick="showPage('dashboard')">Return to Dashboard</button>
+  </div>
+</section>
+
+<section id="reports" hidden>
+  <div class="panel">
+    <h2>Documentation Reports</h2>
+    <p>Reporting and documentation review tools will be added.</p>
+    <button onclick="showPage('dashboard')">Return to Dashboard</button>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © 2026 Trinity Omniscient. All Rights Reserved.
+</footer>
+
+<script>
+function showPage(page) {
+  ["dashboard","documentation","clients","reports"]
+  .forEach(id => {
+    document.getElementById(id).hidden = id !== page;
+  });
+}
+</script>
+
+</body>
+</html>
